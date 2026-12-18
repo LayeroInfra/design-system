@@ -29,7 +29,11 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: [self-hosted, layero-builder]
+    # 🚨 DevSec T-20261217-1, I-3.1: репозиторий ПУБЛИЧНЫЙ — только раннеры
+    # GitHub. Self-hosted раннер узла сборок работал пользователем из группы
+    # docker (= root узла с ключами выкатки прода); форк + PR со своим workflow
+    # на этот label — захват раннера.
+    runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
