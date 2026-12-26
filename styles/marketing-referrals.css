@@ -1,0 +1,86 @@
+/* Marketing page, vendored in landing/referrals.css. Shared Layero palette. */
+.ref-program {
+  --ref-unit: .25rem;
+  --ref-line: 1px;
+  --ref-sm: .875rem;
+  --ref-base: 1rem;
+  --ref-lead: 1.125rem;
+  --ref-medium: 500;
+  --ref-bold: 600;
+  --ref-title: clamp(2.4rem,4.6vw,3.8rem);
+  --ref-section: clamp(1.7rem,3vw,2.25rem);
+  --ref-amount: 10cqw;
+  --ref-heading: 1.06;
+  --ref-tracking: -.048em;
+  --gift-surface: #faf5ff;
+  --gift-icon: #9333ea;
+  --gift-action: #f3e8ff;
+  --ref-wash: color-mix(in srgb,var(--gift-icon) 9%,var(--bg));
+  --ref-fg: color-mix(in srgb,var(--gift-icon) 72%,var(--ink));
+  --ref-shadow: 0 1.3rem 2.8rem color-mix(in srgb,var(--ref-fg) 13%,transparent);
+  --ref-space: calc(var(--ref-unit) * 15);
+  --ref-gap: calc(var(--ref-unit) * 6);
+  --ref-tight: calc(var(--ref-unit) * 3);
+}
+.ref-program [hidden] {display:none!important}
+.ref-program :is(a,summary,input,button):focus-visible {outline:calc(2 * var(--ref-line)) solid var(--ref-fg);outline-offset:var(--ref-unit)}
+.ref-program section {padding-block:var(--ref-space);border-top:var(--ref-line) solid var(--border-soft);scroll-margin-top:var(--ref-space)}
+.ref-program .ref-hero {display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:5%;border:none;padding-block:calc(var(--ref-space) * 1.2)}
+.ref-program :is(h1,h2,h3) {font-weight:var(--ref-bold);letter-spacing:var(--ref-tracking);line-height:var(--ref-heading);text-wrap:balance;margin:0}
+.ref-program h1 {font-size:var(--ref-title);margin-block:calc(var(--ref-unit) * 5)}
+.ref-program h2 {font-size:var(--ref-section);line-height:1.16}
+.ref-program h3 {font-size:var(--ref-lead);letter-spacing:-.02em;line-height:1.35}
+.ref-program p {font-size:var(--ref-base);line-height:1.52;color:var(--graphite);text-wrap:pretty;margin:var(--ref-tight) 0 0}
+.ref-hero .ref-lead {max-width:45ch;font-size:var(--ref-lead)}
+.ref-kicker,.ref-meta,.ref-pair span {display:flex;align-items:center;flex-wrap:wrap;gap:calc(var(--ref-unit) * 2);font-size:var(--ref-sm);font-weight:var(--ref-medium)}
+.ref-kicker svg,.ref-icon {color:var(--gift-icon)}
+.ref-hero .ref-action {display:flex;align-items:center;gap:var(--ref-gap);margin-top:calc(7 * var(--ref-unit));flex-wrap:wrap}
+.ref-action a:not(.btn),.ref-program summary {font-weight:var(--ref-medium)}
+.ref-action a:not(.btn):hover,.ref-program details a {text-decoration:underline;text-underline-offset:var(--ref-unit)}
+.ref-hero .ref-meta {font-size:var(--ref-sm);font-weight:400;line-height:1.47;max-width:55ch}
+.ref-pair {
+  position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;
+  background:radial-gradient(closest-side at 25% 35%, var(--ref-wash),transparent),
+    radial-gradient(color-mix(in srgb,var(--gift-icon) 18%,transparent) 6%,transparent 8%) 0 0 / var(--ref-sm) var(--ref-sm),var(--gift-surface);
+  border-radius:var(--r-xl);aspect-ratio:1.25;border:var(--ref-line) solid var(--gift-action);
+}
+.ref-pair>div {position:absolute;width:52%;border:var(--ref-line) solid var(--gift-action);padding:4.7% 5.2%;box-shadow:var(--ref-shadow);border-radius:3cqw}
+.ref-pair .friend {left:8%;top:10%;transform:rotate(-9deg);background:var(--bg-card)}
+.ref-pair .self {right:7%;bottom:10%;transform:rotate(8deg);background:var(--inverse-card);color:var(--inverse-foreground);border-color:var(--inverse-border)}
+.ref-pair span {font-size:3.25cqw;line-height:1.25}
+.ref-pair svg {width:4cqw;height:4cqw}
+.ref-pair .self svg {color:var(--gift-action)}
+.ref-pair strong {display:block;font:var(--ref-bold) var(--ref-amount)/1.16 var(--sans);letter-spacing:var(--ref-tracking);margin-block:4%}
+.ref-pair small {display:block;font-size:2.55cqw;border-top:var(--ref-line) dashed color-mix(in srgb,currentColor 30%,transparent);padding-top:5%;letter-spacing:0}
+.ref-pair .seal {position:absolute;top:-13%;left:28%;border-radius:50%;box-shadow:var(--ref-shadow);background:var(--gift-action);border:calc(3 * var(--ref-line)) solid var(--bg-card);width:20%;aspect-ratio:1;display:grid;place-items:center;transform:rotate(-45deg)}
+.ref-pair .seal svg {width:5cqw;height:5cqw;color:var(--ref-fg)}
+.ref-pair [data-star] {position:absolute;top:15%;right:19%;width:5cqw;height:5cqw;color:var(--gift-icon)}
+.ref-how {display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--ref-gap) * 1.6);margin-top:calc(9 * var(--ref-unit))}
+.ref-how i {display:grid;place-items:center;background:var(--bg-soft);width:calc(10 * var(--ref-unit));aspect-ratio:1;border-radius:var(--r-md);margin-bottom:calc(4 * var(--ref-unit))}
+.ref-split {display:grid;grid-template-columns:4fr 5fr;gap:9%;align-items:start}
+.ref-calc {display:grid;gap:var(--ref-tight);padding:var(--ref-gap);border:var(--ref-line) solid var(--border-soft);background:var(--bg-app);border-radius:var(--r-lg)}
+.ref-calc :is(label,div) {display:flex;align-items:center;justify-content:space-between;gap:var(--ref-tight);font-weight:var(--ref-medium)}
+.ref-calc div {padding-top:var(--ref-tight);border-top:var(--ref-line) solid var(--border)}
+.ref-calc output {font-size:var(--ref-section);letter-spacing:var(--ref-tracking);font-weight:var(--ref-bold);white-space:nowrap}
+.ref-calc input {width:100%;height:var(--ref-gap);accent-color:var(--ref-fg);cursor:pointer}
+.ref-program details {border-bottom:var(--ref-line) solid var(--border-soft);padding-block:calc(5 * var(--ref-unit))}
+.ref-program details:first-child {padding-top:var(--ref-unit)}
+.ref-program summary {display:flex;align-items:center;justify-content:space-between;gap:var(--ref-tight);cursor:pointer;list-style:none}
+.ref-program summary::-webkit-details-marker {display:none}
+.ref-program summary::after {content:"+";font:var(--ref-medium) var(--ref-lead) var(--mono)}
+.ref-program details[open] summary::after {content:"−"}
+.ref-program .ref-join {display:flex;justify-content:space-between;align-items:center;gap:var(--ref-gap);flex-wrap:wrap}
+@media(max-width:940px){
+  .ref-program .ref-hero {gap:var(--ref-gap)}
+  .ref-pair {aspect-ratio:1.05}
+  .ref-hero .ref-lead {font-size:var(--ref-base)}
+}
+@media(max-width:760px){
+  .ref-program {--ref-space:calc(9 * var(--ref-unit));--ref-title:clamp(2rem,8vw,3.1rem)}
+  .ref-program .ref-hero,.ref-split,.ref-how {grid-template-columns:1fr;gap:var(--ref-gap)}
+  .ref-pair {width:100%;max-width:32rem;justify-self:center;aspect-ratio:1.25}
+  .ref-hero .ref-action {gap:calc(4 * var(--ref-unit))}
+  .ref-calc {padding:calc(4 * var(--ref-unit))}
+  .ref-calc label {font-size:var(--ref-sm)}
+  .ref-program .ref-meta {font-size:var(--ref-sm)}
+}
