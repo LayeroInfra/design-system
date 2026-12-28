@@ -386,15 +386,12 @@
   max-width: 39ch;
   text-wrap: pretty;
 }
-.ref-rules {
-  max-width: calc(220 * var(--ref-u));
-  margin: var(--ref-space) auto;
-}
+.ref-rules { margin-block: var(--ref-space); }
 .ref-rules > div:first-child { text-align: center; }
 .ref-rules .faq { margin-top: calc(8 * var(--ref-u)); }
 .ref-rules .faq summary { padding-block: var(--ref-gap); font-size: var(--ref-lead); }
 .ref-rules .faq summary::after { color: var(--graphite); }
-.ref-rules .faq .ans { padding-bottom: var(--ref-gap); }
+.ref-rules .faq .ans { max-width: none; padding-bottom: var(--ref-gap); }
 .ref-rules .faq .ref-cash-info { color: var(--ref-accent); margin-bottom: calc(3 * var(--ref-u)); }
 .ref-end {
   text-align: center;
