@@ -296,7 +296,7 @@
   mask-composite: intersect;
 }
 .ref-controls, .ref-total { padding: var(--ref-pad); min-width: 0; }
-.ref-count, .ref-stepper, .ref-stepper button, .ref-choices, .ref-choices button, .ref-scale {
+.ref-count, .ref-stepper, .ref-stepper button, .ref-scale {
   display: flex;
   align-items: center;
 }
@@ -352,33 +352,6 @@
   background: var(--bg);
 }
 .ref-scale { justify-content: space-between; color: var(--graphite); font-size: var(--ref-small); }
-.ref-choices {
-  margin-top: calc(7 * var(--ref-u));
-  border-radius: var(--r-md);
-  border: var(--ref-line) solid var(--border-soft);
-  background: var(--bg-soft);
-  padding: var(--ref-u);
-  gap: var(--ref-u);
-  width: fit-content;
-}
-.ref-choices button {
-  justify-content: center;
-  gap: calc(2 * var(--ref-u));
-  border-radius: var(--r-sm);
-  padding: calc(2.75 * var(--ref-u)) calc(4 * var(--ref-u));
-  font-size: var(--ref-small);
-  font-weight: var(--ref-medium);
-  line-height: 1.35;
-  white-space: nowrap;
-  color: var(--graphite);
-  transition: color var(--ref-ease), background var(--ref-ease);
-}
-.ref-choices button[aria-pressed=true] {
-  background: var(--bg);
-  color: var(--ink);
-  box-shadow: 0 var(--ref-line) var(--ref-u) var(--border);
-}
-.ref-choices button:hover { color: var(--ink); }
 .ref-total {
   position: relative;
   display: flex;
@@ -418,7 +391,6 @@
   margin: var(--ref-space) auto;
 }
 .ref-rules > div:first-child { text-align: center; }
-.ref-rules > div > p { margin-top: calc(3 * var(--ref-u)); text-wrap: balance; }
 .ref-rules .faq { margin-top: calc(8 * var(--ref-u)); }
 .ref-rules .faq summary { padding-block: var(--ref-gap); font-size: var(--ref-lead); }
 .ref-rules .faq summary::after { color: var(--graphite); }
@@ -458,7 +430,6 @@
   .ref-example { height: calc(43 * var(--ref-u)); }
   .ref-reward i { right: calc(3 * var(--ref-u)); }
   .ref-calc { --ref-split: 53%; }
-  .ref-choices button { padding-inline: calc(3 * var(--ref-u)); }
 }
 @media (max-width: 800px) {
   .ref-program { --ref-space: calc(14 * var(--ref-u)); --ref-radius: var(--r-lg); --ref-pad: calc(6 * var(--ref-u)); }
@@ -471,7 +442,6 @@
   .ref-total { align-items: center; text-align: center; }
   .ref-total::before { inset: 0 var(--ref-gap) auto; border-left: none; border-top: calc(2 * var(--ref-line)) dashed var(--border); }
   #ref-detail { min-height: 4.65em; }
-  .ref-choices { margin-inline: auto; }
 }
 @media (max-width: 700px) {
   .ref-program { --ref-title: clamp(2.35rem, 9.3vw, 3.25rem); --ref-lead: var(--ref-text); --ref-h3: 1.25rem; }
@@ -493,16 +463,12 @@
   .ref-steps p { max-width: none; }
   .ref-example { height: calc(42 * var(--ref-u)); }
   .ref-sheet { font-size: var(--ref-small); padding-inline: calc(4 * var(--ref-u)); width: min(86%, calc(69 * var(--ref-u))); }
-  .ref-choices { width: 100%; }
-  .ref-choices button { padding-inline: calc(2 * var(--ref-u)); flex: auto; }
   .ref-controls h2 { font-size: clamp(1.42rem, 6vw, 1.875rem); }
   .ref-actions { flex-direction: column; gap: calc(2 * var(--ref-u)); }
   .ref-actions .btn, .ref-loading { width: min(100%, calc(64 * var(--ref-u))); }
   .ref-hero { padding-bottom: calc(6 * var(--ref-u)); }
 }
 @media (max-width: 410px) {
-  .ref-choices button { gap: var(--ref-u); font-size: var(--ref-tiny); }
-  .ref-choices svg { display: none; }
   .ref-stepper button { width: calc(8 * var(--ref-u)); }
   .ref-count { gap: calc(2 * var(--ref-u)); }
   .ref-controls, .ref-total { text-wrap: pretty; }
@@ -513,5 +479,4 @@
 }
 @media (forced-colors: active) {
   #ref-qty { appearance: auto; }
-  .ref-choices button[aria-pressed=true] { border: var(--ref-line) solid ButtonText; }
 }
