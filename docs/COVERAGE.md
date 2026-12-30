@@ -12,7 +12,8 @@
 | Компонент | Где нужно | Статус |
 |---|---|---|
 | **Textarea** | DebugPanel, BetaProgram | ✅ |
-| **Segmented** | NewProject (выбор IDE) | ✅ |
+| **SegmentedControl** | Период, способ вызова, режим и вид графика | ✅ |
+| **Tabs** | Разделы страницы с активной линией | ✅ |
 | **FilterChip** | Dashboard (фильтры статусов) | ✅ |
 | **Spinner** | 5 мест ad-hoc + инлайн в Button | ⬜ |
 | **Checkbox** | Billing | ⬜ |
@@ -40,7 +41,7 @@
 
 1. ✅ Textarea
 2. ✅ Select (мердж нативных)
-3. ⬜ Tabs / Segmented
+3. ✅ Tabs / SegmentedControl
 4. ✅ Spinner + Skeleton (generic канон в ДС)
 5. ⬜ Checkbox / RadioGroup, CodeBlock, EmptyState
 
@@ -48,4 +49,4 @@
 ## Стандартные компоненты (задел, в каталоге)
 
 Добавлены впрок (ещё не на платформе): Progress, Tag, Kbd, Breadcrumbs, Pagination,
-Tabs, Accordion, Slider. Адоптируются по мере появления кейсов.
+Accordion, Slider. Адоптируются по мере появления кейсов.

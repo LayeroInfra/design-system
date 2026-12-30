@@ -2,7 +2,7 @@ import * as React from "react";
 import { Activity, BarChart3 } from "lucide-react";
 
 import { cn } from "@/lib/utils";
-import { Button } from "@/components/ui/button";
+import { Segmented, SegmentedItem } from "@/components/ui/segmented";
 import { Card } from "@/components/ui/card";
 import {
   TimeSeries,
@@ -183,19 +183,20 @@ export const MetricChart = React.forwardRef<HTMLDivElement, MetricChartProps>(
           {/* Вид графика выбирает читатель: у одного показателя важна форма
               изменения, у другого — сравнение соседних значений. */}
           <div className="flex shrink-0 gap-1">
-            {VARIANTS.map((v) => (
-              <Button
-                key={v.id}
-                type="button"
-                size="icon-sm"
-                variant={variant === v.id ? "outline" : "ghost"}
-                aria-pressed={variant === v.id}
-                aria-label={v.label}
-                onClick={() => setVariant(v.id)}
-              >
-                <v.icon className="h-4 w-4" />
-              </Button>
-            ))}
+            <Segmented role="group" aria-label="Вид графика" className="h-8 p-0.5">
+              {VARIANTS.map((v) => (
+                <SegmentedItem
+                  key={v.id}
+                  type="button"
+                  className="size-7 p-0"
+                  active={variant === v.id}
+                  aria-label={v.label}
+                  onClick={() => setVariant(v.id)}
+                >
+                  <v.icon className="h-4 w-4" />
+                </SegmentedItem>
+              ))}
+            </Segmented>
           </div>
         </div>}
 
